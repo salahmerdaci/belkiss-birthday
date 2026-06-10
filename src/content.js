@@ -9,11 +9,12 @@ export const QUEEN_NAME = 'BELKISS'
 
 // Her Royal Fluffiness. Drop a real photo of her cat at
 // public/queen.jpg and it automatically takes the throne.
-// Until then: a hand-picked grey, green-eyed stand-in posing
-// on a turntable like it's a royal pedestal.
+// Until then: a hand-picked, entirely grey, green-eyed Russian
+// Blue posing on a studio-white background like an official
+// government ID photo.
 export const QUEEN_PORTRAIT = [
   `${import.meta.env.BASE_URL}queen.jpg`,
-  'https://cataas.com/cat/4CGBn8ySN95C7cG6?width=720',
+  'https://cataas.com/cat/GSectWVNRGOVZhDC?width=720',
 ]
 
 // Birthday: June 13, 2026 (month is 0-indexed: 5 = June)
