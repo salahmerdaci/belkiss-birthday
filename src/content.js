@@ -52,9 +52,13 @@ export const DECREE_ARTICLES = [
 ]
 
 // The Royal Cabinet — six ministers, six testimonials.
-// Photos are hand-picked from cataas.com for maximum comedy
-// (each `img` is pinned so the cast never changes). Rename the
-// ministers after your friends for maximum damage. 😼
+// RANDOM_MINISTERS = true → a fresh random cat per minister on
+// every visit (the cabinet reshuffles each time she opens it).
+// Set it to false to use the hand-picked funny cast (`img`)
+// instead. Rename the ministers after your friends for maximum
+// damage. 😼
+export const RANDOM_MINISTERS = true
+
 export const CABINET = [
   {
     name: 'General Whiskers',

@@ -1,6 +1,9 @@
-import { CABINET } from '../content.js'
+import { CABINET, RANDOM_MINISTERS } from '../content.js'
 import { useReveal } from '../lib/hooks.js'
 import CatImg from './CatImg.jsx'
+
+// new salt per page load → new random cats every visit
+const SALT = Date.now().toString(36)
 
 export default function Cabinet() {
   const ref = useReveal()
@@ -18,7 +21,11 @@ export default function Cabinet() {
           <article className="minister" key={m.name} style={{ '--d': `${0.1 + i * 0.08}s` }}>
             <div className="minister__photo">
               <CatImg
-                sources={[m.img, `https://cataas.com/cat?width=640&v=${encodeURIComponent(m.name)}`]}
+                sources={
+                  RANDOM_MINISTERS
+                    ? [`https://cataas.com/cat?width=640&v=${encodeURIComponent(m.name)}-${SALT}`, m.img]
+                    : [m.img, `https://cataas.com/cat?width=640&v=${encodeURIComponent(m.name)}-${SALT}`]
+                }
                 alt={`Official portrait of ${m.name}, ${m.title}`}
               />
               <div className="meme-caption minister__caption">{m.title}</div>
